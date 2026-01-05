@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Solar System - 8 Planets</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:black;
+    overflow:hidden;
+}
+
+/* Sun */
+.sun{
+    width:120px;
+    height:120px;
+    background:radial-gradient(circle, #fff700, orange, red);
+    border-radius:50%;
+    box-shadow:0 0 60px orange;
+    position:absolute;
+}
+
+/* Orbit */
+.orbit{
+    position:absolute;
+    border:1px dashed rgba(255,255,255,0.2);
+    border-radius:50%;
+    animation: spin linear infinite;
+}
+
+/* Planet */
+.planet{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    border-radius:50%;
+}
+
+/* Animation */
+@keyframes spin{
+    from{ transform:rotate(0deg); }
+    to{ transform:rotate(360deg); }
+}
+
+/* Mercury */
+.mercury-orbit{ width:180px; height:180px; animation-duration:4s;}
+.mercury{ width:10px; height:10px; background:gray; left:-5px; }
+
+/* Venus */
+.venus-orbit{ width:240px; height:240px; animation-duration:6s;}
+.venus{ width:14px; height:14px; background:orange; left:-7px; }
+
+/* Earth */
+.earth-orbit{ width:300px; height:300px; animation-duration:8s;}
+.earth{ width:16px; height:16px; background:deepskyblue; left:-8px; }
+
+/* Mars */
+.mars-orbit{ width:360px; height:360px; animation-duration:10s;}
+.mars{ width:14px; height:14px; background:red; left:-7px; }
+
+/* Jupiter */
+.jupiter-orbit{ width:450px; height:450px; animation-duration:14s;}
+.jupiter{ width:28px; height:28px; background:#d2b48c; left:-14px; }
+
+/* Saturn */
+.saturn-orbit{ width:550px; height:550px; animation-duration:18s;}
+.saturn{
+    width:24px;
+    height:24px;
+    background:#f5deb3;
+    left:-12px;
+    box-shadow:0 0 0 6px rgba(255,255,255,0.2);
+}
+
+/* Uranus */
+.uranus-orbit{ width:650px; height:650px; animation-duration:22s;}
+.uranus{ width:20px; height:20px; background:#7fffd4; left:-10px; }
+
+/* Neptune */
+.neptune-orbit{ width:750px; height:750px; animation-duration:26s;}
+.neptune{ width:20px; height:20px; background:blue; left:-10px; }
+
+</style>
+</head>
+
+<body>
+
+<div class="sun"></div>
+
+<div class="orbit mercury-orbit"><div class="planet mercury"></div></div>
+<div class="orbit venus-orbit"><div class="planet venus"></div></div>
+<div class="orbit earth-orbit"><div class="planet earth"></div></div>
+<div class="orbit mars-orbit"><div class="planet mars"></div></div>
+<div class="orbit jupiter-orbit"><div class="planet jupiter"></div></div>
+<div class="orbit saturn-orbit"><div class="planet saturn"></div></div>
+<div class="orbit uranus-orbit"><div class="planet uranus"></div></div>
+<div class="orbit neptune-orbit"><div class="planet neptune"></div></div>
+
+</body>
+</html>
